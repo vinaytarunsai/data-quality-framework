@@ -1,0 +1,27 @@
+{
+    "schema": {
+        "columns": {
+            "id": {"type": "int", "required": true},
+            "name": {"type": "str", "required": true},
+            "email": {"type": "str", "required": false},
+            "age": {"type": "int", "required": true},
+            "department": {"type": "str", "required": true},
+            "salary": {"type": "float", "required": true},
+            "status": {"type": "str", "required": true}
+        }
+    },
+    "rules": [
+        {"check": "unique", "columns": ["id"]},
+        {"check": "range", "column": "age", "min": 0, "max": 120},
+        {"check": "range", "column": "salary", "min": 0, "max": 300000},
+        {"check": "allowed_values", "column": "status", "values": ["active", "inactive"]},
+        {"check": "allowed_values", "column": "department", "values": ["Engineering", "Marketing", "Sales", "HR"]},
+        {"check": "pattern", "column": "email", "regex": "^[\\w.]+@[\\w.]+\\.\\w+$"},
+        {"check": "null_threshold", "column": "email", "max_pct": 5.0}
+    ],
+    "anomaly": {
+        "method": "zscore",
+        "threshold": 2.5,
+        "columns": ["salary", "age"]
+    }
+}

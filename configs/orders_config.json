@@ -1,0 +1,23 @@
+{
+    "schema": {
+        "columns": {
+            "order_id": {"type": "int", "required": true},
+            "customer": {"type": "str", "required": true},
+            "amount": {"type": "float", "required": true},
+            "quantity": {"type": "int", "required": true},
+            "region": {"type": "str", "required": true}
+        }
+    },
+    "rules": [
+        {"check": "unique", "columns": ["order_id"]},
+        {"check": "range", "column": "amount", "min": 0, "max": 10000},
+        {"check": "range", "column": "quantity", "min": 1, "max": 100},
+        {"check": "allowed_values", "column": "region", "values": ["East", "West", "North", "South"]},
+        {"check": "null_threshold", "column": "customer", "max_pct": 5.0}
+    ],
+    "anomaly": {
+        "method": "iqr",
+        "threshold": 1.5,
+        "columns": ["amount", "quantity"]
+    }
+}

@@ -1,0 +1,12 @@
+[
+    {"order_id": 1001, "customer": "Alice", "amount": 250.00, "quantity": 2, "region": "East"},
+    {"order_id": 1002, "customer": "Bob", "amount": 175.50, "quantity": 1, "region": "West"},
+    {"order_id": 1003, "customer": "Charlie", "amount": 500.00, "quantity": 5, "region": "East"},
+    {"order_id": 1004, "customer": "Diana", "amount": 89.99, "quantity": 1, "region": "North"},
+    {"order_id": 1005, "customer": "Eve", "amount": 15000.00, "quantity": 3, "region": "East"},
+    {"order_id": 1006, "customer": "Frank", "amount": 320.00, "quantity": 2, "region": "South"},
+    {"order_id": 1007, "customer": null, "amount": 450.00, "quantity": 4, "region": "West"},
+    {"order_id": 1008, "customer": "Henry", "amount": -50.00, "quantity": 1, "region": "East"},
+    {"order_id": 1009, "customer": "Ivy", "amount": 275.00, "quantity": 2, "region": "Invalid"},
+    {"order_id": 1009, "customer": "Ivy", "amount": 275.00, "quantity": 2, "region": "Invalid"}
+]

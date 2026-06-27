@@ -1,0 +1,17 @@
+id,name,email,age,department,salary,status
+1,Alice Johnson,alice@company.com,29,Engineering,85000.00,active
+2,Bob Smith,bob@company.com,35,Marketing,72000.00,active
+3,Charlie Brown,charlie@company.com,42,Engineering,95000.00,active
+4,Diana Ross,diana@company.com,28,Sales,68000.00,inactive
+5,Eve Williams,eve@company.com,31,Engineering,88000.00,active
+6,Frank Miller,frank@company.com,55,Marketing,78000.00,active
+7,Grace Lee,,24,Sales,62000.00,active
+8,Henry Ford,henry@company.com,38,Engineering,92000.00,active
+9,Ivy Chen,ivy@company.com,33,Marketing,75000.00,active
+10,Jack Wilson,jack@company.com,45,Sales,71000.00,active
+11,Kate Brown,kate@company.com,27,Engineering,83000.00,active
+12,Leo Martinez,invalid-email,41,Marketing,77000.00,active
+13,Mia Taylor,mia@company.com,36,Sales,69000.00,retired
+14,Noah Davis,noah@company.com,29,Engineering,350000.00,active
+15,Olivia White,olivia@company.com,-5,Marketing,73000.00,active
+15,Olivia White,olivia@company.com,-5,Marketing,73000.00,active
